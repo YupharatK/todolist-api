@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Environment variables (ห้าม push เด็ดขาด)
+.env
+.env.local
+.env.production
+
+# Upload files (รูปโปรไฟล์ที่ผู้ใช้อัปโหลด)
+uploads/profiles/*
+!uploads/profiles/.gitkeep
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
